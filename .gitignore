@@ -1,0 +1,7 @@
+dist/
+dist-portable/
+node_modules/
+.env
+.env.*
+*.local.html
+__pycache__/
